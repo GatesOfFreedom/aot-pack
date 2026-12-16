@@ -1,0 +1,14 @@
+# Название сборки. Меняется только здесь (и в названии инстанса лаунчера).
+name = "AOT ZBT"
+author = "AOT team"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = ""
+
+[versions]
+minecraft = "1.16.5"
+forge = "36.2.39"
