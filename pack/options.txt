@@ -1,3 +1,4 @@
+version:2586
 renderDistance:8
 guiScale:0
 maxFps:60
