@@ -1,0 +1,4 @@
+#Client-only settings
+[client]
+	#Displays warning about item deletion after updating from older version
+	displayWarning = false
