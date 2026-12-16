@@ -72,13 +72,20 @@ for sub in ("mods", "resourcepacks"):
 # 2. packwiz считает хэши всех файлов и пишет index.toml
 subprocess.run(["packwiz", "refresh", "--build"], cwd=site, check=True)
 
-# 3. options.txt ставим только при первой установке, потом не трогаем настройки игрока
+# 3. Стартовые настройки не перезаписываем
 idx = os.path.join(site, "index.toml")
 with open(idx, encoding="utf-8") as f:
     text = f.read()
-text, n = re.subn(r'(\[\[files\]\]\nfile = "options\.txt"\n(?:[^\[\n].*\n)*)',
-                  lambda m: m.group(1) if "preserve" in m.group(1) else m.group(1) + "preserve = true\n",
-                  text)
+# options.txt и настройки из config/ кладём только если у игрока их ещё нет
+n = 0
+def _preserve(m):
+    global n
+    block = m.group(0)
+    if re.search(r'^file = "(options\.txt|config/[^"]+)"$', block, re.M) and "preserve" not in block:
+        n += 1
+        return block.rstrip("\n") + "\npreserve = true\n"
+    return block
+text = re.sub(r'\[\[files\]\]\n(?:[^\[\n].*\n)*', _preserve, text)
 with open(idx, "w", encoding="utf-8", newline="\n") as f:
     f.write(text)
 packtoml = os.path.join(site, "pack.toml")
@@ -92,4 +99,4 @@ with open(packtoml, "w", encoding="utf-8", newline="\n") as f:
 with open(os.path.join(site, "index.html"), "w", encoding="utf-8") as f:
     f.write('<!DOCTYPE html><meta charset="utf-8"><title>Сборка</title>'
             f'<p>Сборка обновлена. Адрес для лаунчера: <code>{base}pack.toml</code></p>')
-print("Готово:", site, "| options.txt preserve:", bool(n))
+print("Готово:", site, "| preserve:", n)
