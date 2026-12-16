@@ -41,7 +41,8 @@ with open(os.path.join(root, "tools", "optional-mods.txt"), encoding="utf-8") as
 
 optdir = os.path.join(root, "optional")
 os.makedirs(os.path.join(site, "optional-files"), exist_ok=True)
-for jar in sorted(os.listdir(optdir)):
+os.makedirs(os.path.join(site, "mods"), exist_ok=True)
+for jar in sorted(os.listdir(optdir) if os.path.isdir(optdir) else []):
     if not jar.endswith(".jar"):
         continue
     if not re.fullmatch(r"[A-Za-z0-9._+-]+", jar):
@@ -62,6 +63,8 @@ for jar in sorted(os.listdir(optdir)):
         )
 
 for sub in ("mods", "resourcepacks"):
+    if not os.path.isdir(os.path.join(site, sub)):
+        continue
     for n in os.listdir(os.path.join(site, sub)):
         if not re.fullmatch(r"[A-Za-z0-9._+-]+", n):
             sys.exit(f"Плохое имя файла (только латиница, цифры, - _ .): pack/{sub}/{n}")
