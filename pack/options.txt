@@ -4,3 +4,47 @@ maxFps:60
 fullscreen:false
 lang:ru_ru
 resourcePacks:["vanilla","file/aotrp-plitki.zip"]
+key_key.inventory:key.keyboard.j
+key_key.drop:key.keyboard.period
+key_key.advancements:key.keyboard.unknown
+key_key.saveToolbarActivator:key.keyboard.unknown
+key_key.loadToolbarActivator:key.keyboard.unknown
+key_wingsoffreedom.key.equip_handles:key.keyboard.h
+key_wingsoffreedom.key.toggle_tdm_mode:key.keyboard.z
+key_wingsoffreedom.key.tdmg_shoot_left_hook:key.keyboard.q
+key_wingsoffreedom.key.tdmg_shoot_right_hook:key.keyboard.e
+key_wingsoffreedom.key.tdmg_boost:key.keyboard.left.control
+key_wingsoffreedom.key.tdmg_reel_in:key.keyboard.left.alt
+key_wingsoffreedom.key.tdmg_extend_wires:key.keyboard.x
+key_wingsoffreedom.key.tdmg_set_hook_angle:key.keyboard.g
+key_wingsoffreedom.key.tdmg_attack:key.mouse.left
+key_lyonheart.key.reload:key.keyboard.r
+key_key.push_to_talk:key.keyboard.v
+key_key.voice_chat:key.keyboard.k
+key_key.mute_microphone:key.keyboard.m
+key_key.disable_voice_chat:key.keyboard.n
+key_key.hide_icons:key.keyboard.unknown
+key_key.voice_chat_group:key.keyboard.unknown
+key_key.parcool.Crawl:key.keyboard.x
+key_key.parcool.Breakfall:key.keyboard.left.shift
+key_key.parcool.Dodge:key.keyboard.unknown
+key_key.parcool.HorizontalWallRun:key.keyboard.unknown
+key_key.parcool.Flipping:key.keyboard.unknown
+key_key.parcool.QuickTurn:key.keyboard.unknown
+key_key.parcool.RideZipline:key.keyboard.unknown
+key_key.parcool.HideInBlock:key.keyboard.unknown
+key_of.key.zoom:key.keyboard.c
+key_key.travelersbackpack.inventory:key.keyboard.b
+key_key.travelersbackpack.toggle_tank:key.keyboard.unknown
+key_key.travelersbackpack.cycle_tool:key.keyboard.unknown
+key_key.astikorcarts.desc:key.keyboard.y
+key_sndctrl.text.quickvolumemenu.open:key.keyboard.unknown
+key_key.waila.config:key.keyboard.unknown
+key_key.waila.show_overlay:key.keyboard.unknown
+key_key.waila.toggle_liquid:key.keyboard.unknown
+key_key.waila.show_recipes:key.keyboard.unknown
+key_key.waila.show_uses:key.keyboard.unknown
+key_Scene1 start/pause:key.keyboard.unknown
+key_Scene2 start/pause:key.keyboard.unknown
+key_Scene3 start/pause:key.keyboard.unknown
+key_Scene reset:key.keyboard.unknown
