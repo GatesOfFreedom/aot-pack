@@ -1,0 +1,6 @@
+renderDistance:8
+guiScale:0
+maxFps:60
+fullscreen:false
+lang:ru_ru
+resourcePacks:["vanilla","file/aotrp-plitki.zip"]
